@@ -79,7 +79,6 @@ Now, we need to pull the latest version of the repo to our computer. For this, w
 6. Type in the correct folder, for macOS, that looks like this:
 > [!IMPORTANT]
 > Make sure to include the `/chessbot-onboarding` at the end. This will create a chessbot-onboarding folder for the project.
-<img width="1072" alt="Screenshot 2024-01-26 at 11 55 45 AM" src="https://github.com/Comet-Robotics/chessBot/assets/13490766/cf8eb1de-5731-4348-8e7e-5f6f0ad54221">
 7. Done! You now have the Application Source Code on your system!
 
 ### Setting up VSCode
