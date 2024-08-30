@@ -60,7 +60,7 @@ Having a dev folder is important. This is a location where git can pull your pro
 #### Windows
 1. Open Explorer
 2. In the Explorer Address Bar, navigate to `C:/Users`
-3. Choose your user folder
+3. Choose the folder with your username
 4. Create a new folder called "dev" in your user folder.
 > [!WARNING]
 > Saving your dev folder to Desktop or Documents is risky. These locations may be synced by Onedrive on your system, which can cause damage!
