@@ -67,6 +67,7 @@ Having a dev folder is important. This is a location where git can pull your pro
 
 #### MacOS
 Setting up a dev folder on MacOS is simple!
+
 1. Open Finder
 2. Click "Go" at the top of the screen
 3. Click "Home"
@@ -75,11 +76,24 @@ Setting up a dev folder on MacOS is simple!
 > [!WARNING]
 > Saving your dev folder to Desktop or Documents is risky. These locations may be synced by iCloud on your system, which can cause damage!
 
-### Pulling the repo
-Now, we need to pull the latest version of the repo to our computer. For this, we will use Github Desktop. If you prefer to use the command line, feel free, we will not be explaining that in this guide.
+### Forking the repo
+> [!NOTE]
+> Before following this step, make sure you are logged into your Github account!  
+
+Forking a repo basically means making a linked copy of it. Any changes made on the original code can be pulled over to your own copy, but any changes made on the copy do not affect the original. We use this to allow you to work on your code without worrying about affecting anything else.
+
+1. In your web browser, navigate to the ChessBots Onboarding Repo ([Click Here!](https://github.com/Comet-Robotics/chessbot-onboarding))
+2. Click the button near the top that says 'Fork' (Should be located between 'Watch' and 'Star')
+3. The default settings are fine. Just scroll to the bottom and click 'Create Fork'
+4. You can now access your fork at any time by clicking on your Github profile in the top right, and clicking 'Your repositories'
+> [!IMPORTANT]
+> When any updates are made in the original application repo, your fork will then be out-of-date. To update your fork to the latest application code, navigate to the repository, then click 'Sync fork' below the green 'Code' button
+
+### Pulling the forked repo
+Now, we need to pull the latest version of the fork repo to our computer. For this, we will use Github Desktop. If you prefer to use the command line, feel free, we will not be explaining that in this guide.
 
 1. Open GitHub Desktop
-2. In your web browser, navigate to the ChessBots Onboarding Repo ([Click Here!](https://github.com/Comet-Robotics/chessbot-onboarding))
+2. In your web browser, navigate to your fork (Click your Github profile in the top right, click 'Your repositories', then click the chessbot-onboarding repo)
 3. Click the green "Code" button
 4. Click "Open with GitHub Desktop" and accept the prompt.
 5. GitHub Desktop will open with the project. 
@@ -93,7 +107,7 @@ Our last step is to setup VSCode for the project.
 
 1. Open VSCode
 2. Select "Open Folder" and choose the chessbot-onboarding folder located in "dev"
-3. VSCode will prompt you to install the recommended extensions, click yes.
+3. VSCode may prompt you to install the recommended extensions, click yes.
 4. VSCode is ready to use!
 
 ### Installing required dependencies
