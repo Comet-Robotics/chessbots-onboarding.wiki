@@ -101,7 +101,7 @@ ChessBots (and it's application) rely on a variety of external software in order
 
 1. Open VSCode
 2. Open the chessbot-onboarding project
-3. Open a new Terminal in VSCode (Ctrl + Shift + `)
+3. Open a new Terminal in VSCode (Ctrl + Shift + ~)
 4. Run `npm install --global yarn`
 4. Run `yarn`
 6. Done!
@@ -116,7 +116,7 @@ In some situations, Windows will claim you do not have permission to run command
 ## Running the Application!
 
 1. Open the project in VSCode
-2. Open a new Terminal in VSCode (Ctrl + Shift + `)
+2. Open a new Terminal in VSCode (Ctrl + Shift + ~)
 3. Run `yarn run dev`
 4. In your in browser, open `localhost:3000`
 5. To test multiplayer, you can open two tabs, or you can use two different computers connected to the same WiFi network
