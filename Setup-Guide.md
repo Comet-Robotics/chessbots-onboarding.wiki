@@ -117,7 +117,7 @@ ChessBots (and it's application) rely on a variety of external software in order
 2. Open the chessbot-onboarding project
 3. Open a new Terminal in VSCode (Ctrl + Shift + ~)
 4. Run `npm install --global yarn`
-4. Run `yarn`
+4. Run `yarn install`
 6. Done!
 
 ### Windows Permissions Issues
