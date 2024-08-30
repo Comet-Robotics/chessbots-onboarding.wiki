@@ -44,6 +44,13 @@ Node is the software package that the application web engine is built upon. Inst
 3. If prompted, allow it to be added to the PATH
 4. Done!
 
+### Python
+Python is required.
+
+1. Download Python Installer ([Download Here!](https://www.python.org/downloads/))
+2. Proceed with install process
+3. Done!
+
 ## Environment Setup!
 Now that all the software is installed, we can setup our environment for the application! The way I describe is my personal preference, so you can make some changes along the way if preferred. For simplicity, feel free to follow my steps exactly.
 
@@ -92,29 +99,23 @@ Our last step is to setup VSCode for the project.
 ### Installing required dependencies
 ChessBots (and it's application) rely on a variety of external software in order for our code to run. To do this, we use yarn to manage the packages needed.
 
-1. Open Terminal
-2. Type in `npm install --global yarn`
-> [!NOTE]
-> You may need to provide elevated access. Use sudo on MacOS and Administrator on Windows
-3. Type in your user password
-4. This will install yarn to your system using NPM
-5. Open VSCode
-6. Open the chessbot-onboarding project
-7. Open a new Terminal in VSCode (Ctrl + Shift + `)
-8. Run `yarn install`
-9. Run `yarn dev`
-10. In your in browser, open `localhost:3000`
-11. Done!
+1. Open VSCode
+2. Open the chessbot-onboarding project
+3. Open a new Terminal in VSCode (Ctrl + Shift + `)
+4. Run `npm install`
+7. Done!
 
 ### Windows Permissions Issues
 In some situations, Windows will claim you do not have permission to run commands. Follow these steps to fix:
-1. First, Open PowerShell with Run as Administrator.
-2. Then, run this command in PowerShell
-`Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
-3. Close and Re-Open VSCode
+1. First, Open Settings.
+2. Search 'powershell'
+3. Click 'Allow local PowerShell scripts to run without signing'
+4. Make sure that setting is turned on and clicked apply
 
 ## Running the Application!
 
 1. Open the project in VSCode
-2. Open a Terminal in VSCode
-3. Type in "yarn dev"
+2. Open a new Terminal in VSCode (Ctrl + Shift + `)
+3. Run `npm run dev`
+4. In your in browser, open `localhost:9000`
+5. Type in "npm run dev"
