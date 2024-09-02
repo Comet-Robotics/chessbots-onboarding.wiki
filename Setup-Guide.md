@@ -133,4 +133,4 @@ In some situations, Windows will claim you do not have permission to run command
 2. Open a new Terminal in VSCode (Ctrl + Shift + ~)
 3. Run `yarn dev`
 4. In your in browser, open `localhost:3000`
-5. To test multiplayer, you can open the tab in two different browsers
+5. To test multiplayer, you can open the tab in two different browsers, or one tab in normal, and one tab in incognito
