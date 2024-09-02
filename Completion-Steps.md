@@ -13,6 +13,7 @@ The list of the visual typos is included below.
 ### Functional Typos
 These typos are a bit more serious. They are harder to identify, and cause tangible bugs. The typos themselves will not be listed, but the issues they cause will.  
 The list of issues caused by functional typos is included below.
+- For some reason, both players are playing X. Make it so that they play their correct piece
 
 ### Broken Imports
 At the top of every file is a good few lines where you import every outside class you use within that file. Sometimes you rename a file or class, or maybe just forget the import. Now you have the dreaded *Red Squiggly*! These shouldn't be too hard to fix as long as you read what the squiggly is telling you.
@@ -22,3 +23,4 @@ These issues are caused by a larger variety of problems than just typos, and the
 
 ### React Shenanigans
 If you are new to React, or even front-end in general, these may seem like black magic at first. I suggest carefully reading through all the client files, and trying to fully understand the flow. (You may also want to look into things like state and useEffect).
+- The alignment of the board is all wacky. Try to center it
