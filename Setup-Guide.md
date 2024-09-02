@@ -61,7 +61,7 @@ Having a dev folder is important. This is a location where git can pull your pro
 1. Open Explorer
 2. In the Explorer Address Bar, navigate to `C:/Users`
 3. Choose the folder with your username
-4. Create a new folder called "dev" in your that folder.
+4. Create a new folder called "dev" in that folder.
 > [!WARNING]
 > Saving your dev folder to Desktop or Documents is risky. These locations may be synced by Onedrive on your system, which can cause damage!
 
@@ -131,6 +131,6 @@ In some situations, Windows will claim you do not have permission to run command
 
 1. Open the project in VSCode
 2. Open a new Terminal in VSCode (Ctrl + Shift + ~)
-3. Run `yarn run dev`
+3. Run `yarn dev`
 4. In your in browser, open `localhost:3000`
-5. To test multiplayer, you can open two tabs, or you can use two different computers connected to the same WiFi network
+5. To test multiplayer, you can open the tab in two different browsers
