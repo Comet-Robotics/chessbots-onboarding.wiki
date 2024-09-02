@@ -33,7 +33,7 @@ Holds files that both the client and the server share. Usually they are sending 
 
 ### File Structure:
 - `client-types.ts`: A small enum of the different types a client can be.
-- 'game-end-reasons.ts`: Holds a couple enums for the different methods by which a game can end.
+- `game-end-reasons.ts`: Holds a couple enums for the different methods by which a game can end.
 - `game-types.ts`: Holds an enum for the different available piece types, and a class for when a piece is being placed on the board.
 - `game-engine.ts`: This handles all of the actual tictactoe game logic. Also is what stores the board.
 #### message
