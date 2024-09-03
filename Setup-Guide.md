@@ -87,7 +87,7 @@ Forking a repo basically means making a linked copy of it. Any changes made on t
 3. The default settings are fine. Just scroll to the bottom and click 'Create Fork'
 4. You can now access your fork at any time by clicking on your Github profile in the top right, and clicking 'Your repositories'
 > [!IMPORTANT]
-> When any updates are made in the original application repo, your fork will then be out-of-date. To update your fork to the latest application code, navigate to the repository, then click 'Sync fork' below the green 'Code' button
+> When any updates are made in the original application repo, your fork will then be out-of-date. To update your fork to the latest application code, navigate to the repository, then click 'Sync fork' below the green 'Code' button. Next click the green 'Update Branch' button.
 
 ### Pulling the forked repo
 Now, we need to pull the latest version of the fork repo to our computer. For this, we will use Github Desktop. If you prefer to use the command line, feel free, we will not be explaining that in this guide.
