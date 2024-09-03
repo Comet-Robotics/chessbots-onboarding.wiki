@@ -20,12 +20,9 @@ The client is user-side and handles sending input from the user to the server an
 ### File Structure:
 - `tsconfig.json`: Client specific Typescript settings. React stuff.
 - `vite-env.d.ts`: Vite environment settings. We just use defaults, so nothing much in here.
-- `main.tsx`: Called by `index.html` in the root. Creates the renderer for all our css elements.
+- `main.tsx`: Called by `index.html` in the root.
 - `index.css`: Imported by `main.tsx`. Holds the css for the html elements we use. Defines the look and feel, as well as the position and layout of our react components.
-- `App.css`: Determines the text alignment on the webpage.
 - `App.tsx`: This is the important file for the client. It handles basically everything from the code that runs to the components that are rendered.
-#### assets
-This folder simply stores all the assets used for the client. There is a default react asset in there right now, but we don't actually use it.
 
 ## Common
 Found in `/src/common`.
