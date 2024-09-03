@@ -1,6 +1,3 @@
-> [!Important]
-> While this is here, the completion steps are UNFINISHED! Please do no start working on them until the application is officially announced as open
-
 There are a few categories of issues that need to be fixed. They are (mostly) of equal importance for the sake of the application, but vary drastically in difficulty and scope. For the more difficult issues, there are included hints. Viewing the hints will have no effect on the acceptance chance of your application, and is in fact encouraged. However, you are free to try and solve issues without hints if you wish to challenge yourself.
 
 ## API and WebSocket Issues
