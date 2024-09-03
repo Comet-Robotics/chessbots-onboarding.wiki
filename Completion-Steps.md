@@ -18,9 +18,9 @@ These issues are the most minor, and are by far the easiest to fix. They have no
 
 **Steps to Reproduce:** Open the application, and look at the tab name in your browser.
 
-**Expected Result:** The tab name is spelled "ChessBots Onboarding".
+**Expected Result:** The tab name is spelled "ChessBots Application".
 
-**Actual Result:** The tab name is spelled "Chezbot Onboarding".
+**Actual Result:** The tab name is spelled "Chezbot Application".
 
 ## Functional Typos
 These typos are a bit more serious. They are harder to identify, and cause tangible bugs. The typos themselves will not be listed, but the issues they cause will.  
