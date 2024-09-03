@@ -35,3 +35,6 @@ On the right, there is a section for labels. You MUST include the `submission` l
 
 #### Reviewers:
 On the right, there is a section for reviewers. By adding someone as a reviewer, it will notify them whenever you submit your pull request. To get your application reviewed in a timely manner, please add Dylan Brose as a reviewer (it will show my username as xXDMOGXx when you type my name).
+
+### Submitting the pull request
+After double checking that you've entered all the information needed into the pull request, you can click the green 'Create pull request' button under the description box.
