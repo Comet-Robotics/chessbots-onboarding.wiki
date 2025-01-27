@@ -1,3 +1,5 @@
+This is the onboarding resource library. If you come across any good resources you believe should be added here, please link them in the #chess-bot-programming discord channel.
+
 ### Programming Fundamentals
 [Datatype Basics](https://press.rebus.community/programmingfundamentals/chapter/data-types/)  
 [Array Basics](https://press.rebus.community/programmingfundamentals/chapter/arrays-and-lists/)  
