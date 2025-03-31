@@ -7,7 +7,7 @@ By following this guide, you should be able to have all of the necessary softwar
 
 ## Software Required
 * Git
-* Text Editor (vsCode)
+* Text Editor (Visual Studio Code)
 * NodeJS
 * Python
 
@@ -15,7 +15,7 @@ By following this guide, you should be able to have all of the necessary softwar
 ### Git
 Git is the software that allows users to collaborate with their code! Having this allows you to pull the latest version of the Application Repository onto your computer. If you already have Git installed, you can bypass this step. If you aren't sure, follow along. The simplest way to ensure Git is set up properly is to use a client like GitHub Desktop. This is how we will install moving forward.
 
-1. Create an account at Github.com
+1. Create an account at github.com
 > [!TIP]
 > If you already have an account, you can use your existing one
 2. Download GitHub Desktop for your system ([Download Here!](https://desktop.github.com/))
@@ -29,9 +29,9 @@ Git is the software that allows users to collaborate with their code! Having thi
 VSCode is simply a text editor with a lot of great features for software development, such as powerful extensions, syntax hinting, and Git integration. This is what we recommend for all ChessBots (and Application) development for its ease of use. If you want to use another text editor, you may have a more difficult time moving forward since some of our extensions may not be compatible. 
 
 1. Download VSCode ([Download Here!](https://code.visualstudio.com/download))
-2. Proceed with install process
+2. Proceed with install process.
 > [!NOTE] 
-> If you are using MacOS, make sure to move to the application folder! It is not automatic for VSCode!
+> If you are using MacOS, make sure to move `Visual Studio Code.app` from the DMG to the Applications folder before launching! It is not automatic for VSCode!
 3. Done!
 
 ### NodeJS
@@ -41,15 +41,8 @@ Node is the software package that the application web engine is built upon. Inst
 > [!IMPORTANT]  
 > Select the LTS version, not current version
 2. Proceed with installer setup. 
-3. If prompted, allow it to be added to the PATH
+3. If prompted, allow it to be added to the PATH.
 4. Done!
-
-### Python
-Python is required.
-
-1. Download Python Installer ([Download Here!](https://www.python.org/downloads/))
-2. Proceed with install process
-3. Done!
 
 ## Environment Setup!
 Now that all the software is installed, we can setup our environment for the application! The way I describe is my personal preference, so you can make some changes along the way if preferred. For simplicity, feel free to follow my steps exactly.
@@ -107,8 +100,15 @@ Our last step is to setup VSCode for the project.
 
 1. Open VSCode
 2. Select "Open Folder" and choose the chessbot-onboarding folder located in "dev"
-3. VSCode may prompt you to install the recommended extensions, click yes.
+3. VSCode may prompt you to install the recommended extensions with a notification , click "Install".
 4. VSCode is ready to use!
+
+### Windows Permissions Issues
+In some situations, Windows will claim you do not have permission to run commands. Follow these steps to fix:
+1. First, Open Settings.
+2. Search 'powershell'
+3. Click 'Allow local PowerShell scripts to run without signing'
+4. Make sure that setting is turned on and click apply.
 
 ### Installing required dependencies
 ChessBots (and it's application) rely on a variety of external software in order for our code to run. To do this, we use yarn to manage the packages needed.
@@ -120,17 +120,12 @@ ChessBots (and it's application) rely on a variety of external software in order
 4. Run `yarn install`
 6. Done!
 
-### Windows Permissions Issues
-In some situations, Windows will claim you do not have permission to run commands. Follow these steps to fix:
-1. First, Open Settings.
-2. Search 'powershell'
-3. Click 'Allow local PowerShell scripts to run without signing'
-4. Make sure that setting is turned on and clicked apply
 
 ## Running the Application!
 
 1. Open the project in VSCode
 2. Open a new Terminal in VSCode (Ctrl + Shift + ~)
-3. Run `yarn dev`
-4. In your in browser, open `localhost:3000`
-5. To test multiplayer, you can open the tab in two different browsers
+3. Run `yarn dev`.
+4. Wait for a line in your terminal that looks like this: `Server is listening on port 3000.`
+5. In your web browser, open `localhost:3000`.
+6. To test multiplayer, you can open the same link in two different browsers.
