@@ -1,14 +1,14 @@
 ## Introduction
 Once you believe that you've properly completed all of the submission steps, and want to submit your application for review, follow these steps below.  
 > [!Note]
-> To be eligible to be added to the ChessBots repo, you must:
+> To be eligible to be added to the ChessBots Server repo, you must:
 > 1. Be a current UTD Sudent
 > 2. Have paid your Comet Robotics member dues for the semester
-> 3. Have successfully passed the application
+> 3. Have successfully passed this application
 
 ## Submission
 > [!Important]
-> Before merging, make sure your fork is synced with the main application repo! This will prevent merge conflicts. (If you do end up running into merge conflicts that you don't know how to fix while trying to submit, please come to a Friday ChessBots meeting to get it resolved)  
+> Before merging, make sure your fork is synced with the main application repo! This will prevent merge conflicts. (If you do end up running into merge conflicts that you don't know how to fix while trying to submit, please come to a ChessBots meeting to get it resolved)  
 
 ### Starting the pull request
 1. Go to your forked repo
